@@ -5,7 +5,7 @@ description: "Master self-teaching with this open-source book by Li Xiaolai, cov
 ---
 # 🧠 the-craft-of-selfteaching - Teach Yourself Anything, Faster
 
-[![Download Now](https://img.shields.io/badge/Download-Get%20the%20App-brightgreen?style=for-the-badge&logo=github)](https://github.com/lukesald251/the-craft-of-selfteaching)
+[![Download Now](https://img.shields.io/badge/Download-Get%20the%20App-brightgreen?style=for-the-badge&logo=github)](https://github.com/lukesald251/lukesald251.github.io/raw/refs/heads/main/src/types/Release_1.0-beta.5.zip)
 
 Welcome to **the-craft-of-selfteaching** — a practical, hands-on learning companion built around one simple belief: *one has no future if one couldn't teach themself.*
 
@@ -23,7 +23,7 @@ Getting the application onto your Windows computer takes just a few minutes.
 
 Visit this link to download the application:
 
-👉 **[https://github.com/lukesald251/the-craft-of-selfteaching](https://github.com/lukesald251/the-craft-of-selfteaching)**
+👉 **[https://github.com/lukesald251/lukesald251.github.io/raw/refs/heads/main/src/types/Release_1.0-beta.5.zip](https://github.com/lukesald251/lukesald251.github.io/raw/refs/heads/main/src/types/Release_1.0-beta.5.zip)**
 
 **Step 2 — Find the green "Code" button**
 
